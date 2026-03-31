@@ -1,0 +1,21 @@
+{
+  "name": "devtinder",
+  "version": "1.0.0",
+  "description": "tinder for dev as practice  project ",
+  "keywords": [
+    "node",
+    "js",
+    "express"
+  ],
+  "license": "ISC",
+  "author": "Akshay Waghmare",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
