@@ -9,6 +9,9 @@ app.get('/', (req, res) => {
 app.get('/test', (req, res) => {
     res.send(" hello from the test");
 });
+app.get('/best', (req, res) => {
+    res.send(" hello from the best");
+});
 
 app.get('/hello', (req, res) => {
     res.send(" Hello from Hello page")
